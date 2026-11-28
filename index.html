@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081a38">
+  <title>Mis XV años | Luis Eduardo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music-btn" onclick="musica()" id="musicBtn">
+    🎵 Activar música
+  </button>
+
+  <div class="estrellas"></div>
+
+  <main class="invitacion">
+
+    <!-- PORTADA -->
+    <section class="sobre" id="sobre">
+      <div class="sobre-contenido">
+
+        <div class="corona">✦</div>
+
+        <p class="etiqueta">UNA INVITACIÓN ESPECIAL</p>
+
+        <h1>Mis XV años</h1>
+
+        <div class="adorno">❖ ❖ ❖</div>
+
+        <p class="abrir">
+          Tenemos una pregunta especial para ti...
+        </p>
+
+        <button class="boton-principal" onclick="abrirInvitacion()">
+          ABRIR INVITACIÓN ✨
+        </button>
+
+      </div>
+    </section>
+
+    <!-- INVITACIÓN -->
+    <section id="contenido" class="oculto">
+
+      <div class="marco">
+
+        <div class="esquinas">✦</div>
+
+        <p class="pequeno">
+          CON LA BENDICIÓN DE DIOS
+        </p>
+
+        <h2>Te invitamos a celebrar</h2>
+
+        <div class="numero">15</div>
+
+        <p class="mis">
+          MIS QUINCE AÑOS
+        </p>
+
+        <div class="linea"></div>
+
+        <h1 class="nombre">
+          LUIS EDUARDO<br>
+          BLACOTI GUZMÁN
+        </h1>
+
+        <p class="frase">
+          "La vida está llena de momentos únicos,
+          y los más hermosos son aquellos que
+          compartimos con las personas especiales."
+        </p>
+
+        <div class="fecha">
+
+          <span>08</span>
+
+          <div>
+            <strong>DICIEMBRE</strong>
+            <small>DEL 2026</small>
+          </div>
+
+        </div>
+
+        <p class="mensaje">
+          Será un honor contar con tu presencia
+          en esta celebración tan especial.
+        </p>
+
+        <div class="linea"></div>
+
+        <!-- NOMBRAMIENTO -->
+
+        <p class="pequeno">
+          UNA MISIÓN MUY ESPECIAL
+        </p>
+
+        <h2 class="titulo-madrina">
+          QUEREMOS HACERTE UNA PREGUNTA...
+        </h2>
+
+        <div class="anillo">
+          💍
+        </div>
+
+        <p class="nombre-madrina">
+          VALERIA SALVATIERRA
+        </p>
+
+        <p class="subtitulo">
+          Tenemos el honor de invitarte a formar
+          parte de uno de los momentos más
+          importantes de esta celebración.
+        </p>
+
+        <h2 class="pregunta">
+          ¿ACEPTARÍAS SER MI
+          <br>
+          MADRINA DE ANILLO?
+        </h2>
+
+        <p class="frase-madrina">
+          Tu presencia y cariño harán que este
+          momento sea aún más inolvidable.
+          Sería una alegría enorme contar contigo.
+        </p>
+
+        <div class="botones">
+
+          <button
+            class="aceptar"
+            onclick="responder('Sí')">
+            ¡SÍ, ACEPTO! 💙
+          </button>
+
+          <button
+            class="rechazar"
+            onclick="responder('No')">
+            No puedo
+          </button>
+
+        </div>
+
+        <div id="respuesta" class="respuesta"></div>
+
+        <div class="linea"></div>
+
+        <p class="despedida">
+          CON MUCHO CARIÑO
+        </p>
+
+        <h2 class="firma">
+          Luis Eduardo
+        </h2>
+
+        <div class="decoracion">
+          ✦ ✧ ❖ ✧ ✦
+        </div>
+
+        <p class="final">
+          ¡TE ESPERAMOS!
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
+
